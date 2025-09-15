@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+header{
+    background-color: green;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+#inicio{
+    height: 100vh;
+    width: 100vw;
+}
+
+.txtimg{
+    display: flex;
+}
+
+.text{
+    margin: 10% 10%;
+}
